@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173B45">
+  <title>عَون | منصة التمكين والدعم المدرسي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#">
+        <span class="brand-mark">ع</span>
+        <span><strong>عَون</strong><small>منصة التمكين والدعم المدرسي</small></span>
+      </a>
+      <div class="side-label">القائمة الرئيسية</div>
+      <nav class="nav-list">
+        <button class="nav-link active" data-section="home"><span>⌂</span> الرئيسية</button>
+        <button class="nav-link" data-section="teachers"><span>✎</span> قسم المعلمات</button>
+        <button class="nav-link" data-section="counselor"><span>♡</span> الموجهة الطلابية</button>
+        <button class="nav-link" data-section="vice"><span>▦</span> قسم الوكيلة</button>
+        <button class="nav-link" data-section="shared"><span>✧</span> الخدمات المشتركة</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="mini-note"><span class="status-dot"></span> بياناتك محفوظة على هذا الجهاز</div>
+        <button class="nav-link" id="printBtn"><span>⎙</span> طباعة / حفظ PDF</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn">☰</button>
+        <div class="breadcrumb">
+          <span>عَون</span><b>/</b>
+          <strong id="pageCrumb">الرئيسية</strong>
+        </div>
+        <div class="top-actions">
+          <label class="search-wrap">
+            <span>⌕</span>
+            <input id="globalSearch" type="search" placeholder="ابحثي عن أداة...">
+          </label>
+          <button class="icon-btn" id="soundBtn" title="الصوت">♫</button>
+          <button class="icon-btn" id="themeBtn" title="تغيير المظهر">☾</button>
+        </div>
+      </header>
+
+      <!-- الرئيسية -->
+      <section class="page-section active" id="home">
+        <div class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">منصة واحدة.. أثر أكبر</span>
+            <h1>أهلاً بكِ في <em>عَون</em></h1>
+            <p>مساحة تجمع أدواتك اليومية، وتساند جهودك التعليمية والإرشادية والإدارية.</p>
+            <button class="primary-btn" data-go="teachers">استكشفي الأدوات ←</button>
+          </div>
+          <div class="hero-art">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="hero-symbol">عَون<span>✦</span></div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><span class="eyebrow">مساحتك اليومية</span><h2>اختاري القسم المناسب</h2></div>
+          <span class="muted" id="todayLabel"></span>
+        </div>
+
+        <div class="role-grid">
+          <button class="role-card role-teacher" data-go="teachers">
+            <span class="role-icon">✎</span>
+            <span class="role-title">قسم المعلمات</span>
+            <span>التعليم والتحفيز وبناء المعرفة</span>
+            <b>استكشاف القسم ←</b>
+          </button>
+          <button class="role-card role-counselor" data-go="counselor">
+            <span class="role-icon">♡</span>
+            <span class="role-title">الموجهة الطلابية</span>
+            <span>الدعم النفسي والسلوكي والمهاري</span>
+            <b>استكشاف القسم ←</b>
+          </button>
+          <button class="role-card role-vice" data-go="vice">
+            <span class="role-icon">▦</span>
+            <span class="role-title">قسم الوكيلة</span>
+            <span>التنظيم والمتابعة والمؤشرات</span>
+            <b>استكشاف القسم ←</b>
+          </button>
+          <button class="role-card role-shared" data-go="shared">
+            <span class="role-icon">✧</span>
+            <span class="role-title">الخدمات المشتركة</span>
+            <span>تصميم وإبداع وأدوات مساندة</span>
+            <b>استكشاف القسم ←</b>
+          </button>
+        </div>
+
+        <div class="section-heading">
+          <div><span class="eyebrow">لمحة سريعة</span><h2>مساحة العمل</h2></div>
+          <button class="text-btn" id="summaryBtn">تلخيص شامل ↗</button>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><span>الأدوات المتاحة</span><strong id="toolCount">0</strong><small>في الأقسام الأربعة</small></article>
+          <article class="stat-card"><span>السجلات المحفوظة</span><strong id="savedCount">0</strong><small>على هذا الجهاز</small></article>
+          <article class="stat-card"><span>أفكار الدروس</span><strong id="ideaCount">0</strong><small>في بنك الأفكار</small></article>
+          <article class="stat-card"><span>آخر تحديث</span><strong class="stat-word" id="lastSaved">—</strong><small>حفظ تلقائي محلي</small></article>
+        </div>
+
+        <div class="home-bottom">
+          <div class="panel">
+            <div class="panel-heading"><div><span class="eyebrow">وصول سريع</span><h3>أدوات مقترحة</h3></div></div>
+            <div class="quick-links" id="quickLinks"></div>
+          </div>
+          <div class="panel tip-panel">
+            <span class="tip-icon">✦</span>
+            <span class="eyebrow">تذكير لطيف</span>
+            <h3>كل خطوة صغيرة تصنع فرقاً.</h3>
+            <p>استخدمي عَون لتنظيم أفكارك ومتابعة أعمالك اليومية، واحتفظي بنسخة احتياطية من بياناتك عند الحاجة.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم المعلمات -->
+      <section class="page-section" id="teachers">
+        <div class="section-intro">
+          <span class="eyebrow">التعليم والإبداع</span>
+          <h1>قسم المعلمات</h1>
+          <p>أدوات تساعدك على قياس الفهم، وتحفيز الطالبات، وتنظيم الأفكار التعليمية.</p>
+        </div>
+        <div class="tool-grid" id="teacherTools"></div>
+      </section>
+
+      <!-- قسم الموجهة الطلابية -->
+      <section class="page-section" id="counselor">
+        <div class="section-intro">
+          <span class="eyebrow">الرعاية والتمكين</span>
+          <h1>قسم الموجهة الطلابية</h1>
+          <p>مساحة للتأمل والدعم وبناء العادات الإيجابية ومهارات الحياة.</p>
+        </div>
+        <div class="notice">
+          <strong>خصوصية مهمة:</strong>
+          تجنبي إدخال بيانات تعريفية أو معلومات حساسة عن الطالبات.
+        </div>
+        <div class="tool-grid" id="counselorTools"></div>
+      </section>
+
+      <!-- قسم الوكيلة -->
+      <section class="page-section" id="vice">
+        <div class="section-intro">
+          <span class="eyebrow">التنظيم والمتابعة</span>
+          <h1>قسم الوكيلة</h1>
+          <p>أدوات مساندة لتنظيم العمل المدرسي ومتابعة المبادرات والمؤشرات.</p>
+        </div>
+        <div class="tool-grid" id="viceTools"></div>
+      </section>
+
+      <!-- الخدمات المشتركة -->
+      <section class="page-section" id="shared">
+        <div class="section-intro">
+          <span class="eyebrow">مساحة الإبداع</span>
+          <h1>الخدمات المشتركة</h1>
+          <p>أدوات جاهزة للتصميم والكتابة والتوثيق وتنظيم الأنشطة.</p>
+        </div>
+        <div class="tool-grid" id="sharedTools"></div>
+      </section>
+
+      <footer class="footer">
+        <span>عَون © <span id="year"></span></span>
+        <span>صُنع ليكون العطاء أسهل</span>
+        <span>يحفظ البيانات محلياً على جهازك</span>
+      </footer>
+    </main>
+  </div>
+
+  <!-- النافذة التفاعلية للأدوات -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" id="modalCategory">أداة</span>
+          <h2 id="modalTitle">عنوان الأداة</h2>
+        </div>
+        <button class="icon-btn close-modal" id="closeModal">×</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+      <div class="modal-foot">
+        <span class="save-hint">✦ يتم حفظ المدخلات على هذا الجهاز</span>
+        <button class="secondary-btn close-modal">إغلاق</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
